@@ -1,29 +1,49 @@
-# Welcome to your Lovable project
+# MoneyWise – Pocket Money and Savings Tracker
 
-This project was built with [Lovable](https://lovable.dev).
+A simple and beautiful browser-based app that helps students track their pocket money, expenses, and savings goals.
 
-## Build with Lovable
+**Built for IAIB 2026**
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Live Demo
+[Click here to open the live app](PASTE_YOUR_VERCEL_LINK_HERE)
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Features
 
-## Development
+- Add income (pocket money) and expenses
+- Edit and delete any transaction
+- Filter transactions by category and date range
+- Set a savings goal with target amount and date
+- Visual progress bar toward the savings goal
+- Spending breakdown chart by category
+- Smart alerts:
+  - How much to save per day to reach the goal
+  - Which category is taking the highest percentage of spending
+- Fully responsive (works on mobile and laptop)
+- Data is saved in the browser (localStorage) – no login required
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Tech Stack
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
+- React + TypeScript
+- Vite
 - Tailwind CSS
+- shadcn/ui
+- Chart.js
+- localStorage
+- Built with Lovable
+
+## How to Run Locally
+
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm run dev`
+4. Open the local URL shown in the terminal
+
+## Project Structure
+
+- `src/routes/index.tsx` → Main application page
+- `src/lib/moneywise.ts` → Core logic and calculations
+- `src/components/moneywise/` → Custom components (Entry Form, Chart, etc.)
+
+## Author
+Lovinsh Singh
+
