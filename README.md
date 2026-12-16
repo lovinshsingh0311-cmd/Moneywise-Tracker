@@ -5,7 +5,7 @@ A simple and beautiful browser-based app that helps students track their pocket 
 **Built for IAIB 2026**
 
 ## Live Demo
-[Click here to open the live app](PASTE_YOUR_VERCEL_LINK_HERE)
+[Click here to open the live app](moneywise-tracker-one.vercel.app)
 
 ## Features
 
